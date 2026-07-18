@@ -1,0 +1,17 @@
+{
+  "envId": "{{envId}}",
+  "framework": {
+    "name": "xing-wang",
+    "plugins": {
+      "client": {
+        "use": "@cloudbase/framework-plugin-website",
+        "inputs": {
+          "installCommand": "npm ci",
+          "buildCommand": "npm run build",
+          "outputPath": "dist",
+          "cloudPath": "/"
+        }
+      }
+    }
+  }
+}
